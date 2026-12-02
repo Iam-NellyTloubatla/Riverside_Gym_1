@@ -1,0 +1,11 @@
+member_id,name,plan,join_date,visits
+M01, Alice Brown ,Basic,2026-01-05,12
+M02,Brian Dube,Premium,2026-01-12,20
+M03,Chipo Moyo,Standard,2026-02-01,8
+M04,Dan Smit,Gold,2026-02-03,5
+M05,Esther Naidoo,Basic,2026-02-15,abc
+M06,Farai Khumalo,Standard,2026-13-02,10
+M07,Grace Lee,Premium,2026-03-01,-4
+M08,Henry Adams,Basic,2026-03-10,0
+M09,Ife Okafor,Standard,2026-03-15,15
+M10,Jabu Zulu,Premium,2026-03-20,3
